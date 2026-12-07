@@ -34,6 +34,12 @@ Modelin hedefi, etiketli veri tablosundaki sıradaki trend sınıfıdır. Bu dü
 - [Eğitim not defteri](model_with_L2.ipynb), her hissenin satırlarını %70 eğitim, %15 doğrulama ve %15 test olarak ayırır. Ölçekleyicileri eğitim bölümüne uyarlar ve ayrılan test bölümünde karışıklık matrisini gösterir.
 - [API](main.py) seçilen hissenin verilerinden aynı genişlikte pencereler oluşturur. Arka arkaya gelen aynı tahminleri teke indirir. [Plotly arayüzü](templates/index.html) böylece yön değişimlerini işaretler.
 
+## Uygulama ekranı
+
+LOGO için fiyat mumları ve modelin yön değiştirdiği noktalar aynı grafikte gösteriliyor. Yeşil işaret yükseliş, kırmızı işaret düşüş beklentisini gösteriyor.
+
+[![LOGO hissesinin mum grafiği ve modelin alış ve satış sinyalleri](docs/logo-trend-analizi.png)](docs/logo-trend-analizi.png)
+
 ## Eğitim ve test çıktıları
 
 Aşağıdaki grafikler [eğitim not defterindeki](model_with_L2.ipynb) kayıtlı çalıştırmadan alınmıştır. Solda eğitim ve doğrulama kaybı, sağda ayrılan test bölümünün ROC eğrisi var. ROC AUC değeri bu çalıştırmada **0,840** olarak kaydedilmiş.
@@ -44,7 +50,7 @@ Aşağıdaki grafikler [eğitim not defterindeki](model_with_L2.ipynb) kayıtlı
 
 ## Klasör yapısı
 
-`templates/` web şablonunu, `docs/` eğitim grafiklerini içerir. API giriş noktası `main.py` ve eğitim not defteri kök dizindedir.
+`templates/` web şablonunu, `docs/` eğitim grafiklerini ve uygulama ekran görüntüsünü içerir. API giriş noktası `main.py` ve eğitim not defteri kök dizindedir.
 
 ## Çalıştırma
 
